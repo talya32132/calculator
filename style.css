@@ -1,0 +1,107 @@
+
+.centeredFlex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+* { box-sizing: border-box; }
+a { text-decoration: none; }
+body {
+    margin: 0;
+    height: 100vh;
+}
+
+button{
+    border: 0px solid;
+}
+
+.mainContainer{
+    height: 70vh;
+    width: 20vw;
+    margin-left: 20%;
+    margin-top: 3%;
+    /* border: 1px black solid;*/
+    text-align: center;
+    background : rgb(220, 8, 132);
+    border-radius: 15px;
+}
+
+.numberContainer{
+    width: 100%;
+    height: 19%;
+    background : rgb(255, 88, 185);
+    border-radius: 2px;
+    margin-bottom: 13px;
+}
+
+.numbersContainer{
+    width: 91%;
+    height: 30%;
+    margin-left: 5%;
+    display: flex;
+    margin-top: 3%;
+}
+
+.first3Container{
+    height: 100%;
+    width: 32%;
+    padding : 7px;
+}
+
+.zeroContainer{
+    height: 9%;
+    width: 87.5%;
+    padding : 7px;
+    margin-left: 7%;
+    margin-top: 4.5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    Justify-content: space-between;
+}
+
+#t{
+    color:rgb(253, 157, 208);
+}
+
+.calculationsContainer{
+    width: 84.5%;
+    height: 18%;
+    /*border: 1px black solid;*/
+    margin-left: 9.6%;
+    margin-top: 6%;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    Justify-content: space-between;
+}
+
+.screenContainer{
+    height: 16%;
+    width: 92%;
+    padding : 7px;
+    margin-left: 4%;
+    margin-top: 4%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    Justify-content: space-between;
+    background-color: rgb(253, 157, 208)
+}
+
+
+.slanted-border {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -15px;
+    right: -15px; 
+  }
+
+
+.Container1{
+    width: 100%;
+    height: 40%;
+    border: 1px black solid
+}

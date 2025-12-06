@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="path/to/DS-Digital-Regular.ttf">
+    <link rel="stylesheet" type="text/css" href="path/to/DS-Digital-Bold.ttf">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="calculation.js"></script>
+    
+</head>
+<body class="centeredFlex">
+        <div class="mainContainer ">
+            <div class="screenContainer">
+                <div class="Container1" id="targil" style="width: 100%; height: 40%; border: 1px solid white"></div>
+                <div class="Container1" style="display: flex; width: 100%; height: 55%; border: 1px rgb(253, 157, 208)">
+                    <div class="Container1" id="screen" style="width: 90%; height: 100%; border: 1px solid white; font-family: Helvetica, Arial, sans-serif;">0</div>
+                    <div class="Container1" id="op" style="width: 10%; height: 100%; border: 1px solid white;"></div>
+                </div>
+                
+            </div>
+            <div class = "numbersContainer centeredFlex">
+                <div class="first3Container">
+                    <button class="numberContainer" id="t" onclick="updateScreen('C')" >C</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('1')">1</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('4')">4</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('7')">7</button>
+                </div>
+                
+                <div class="first3Container" style="height: 100%;">
+                    <button class="numberContainer" id="t" onclick="updateScreen('DEL')">CE</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('2')">2</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('5')">5</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('8')">8</button>
+                </div>
+
+                <div class="first3Container" style="height: 100%;">
+                    <button class="numberContainer" id="t" onclick="updateScreen('DEL')"> ->>> </button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('3')">3</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('6')">6</button>
+                    <button class="numberContainer" id="t" onclick="updateScreen('9')">9</button>
+                </div>
+            </div>
+
+            <div class="zeroContainer">
+                <button class="numberContainer" id="t" style="width: 46%; height: 100%;" onclick="updateScreen('.')">.</button>
+                <button class="numberContainer" id="t" style="width: 46%; height: 100%;" onclick="updateScreen('0')">0</button>
+            </div>
+
+            <!--<div class="slanted-border"></div>-->
+        
+            <div class="calculationsContainer"> 
+                <button class="numberContainer" id="t" style="width: 45%; height: 30%;" onclick="plusScreen('+')">+</button>
+                <br>
+                <button class="numberContainer" id="t" style="width: 45%; height: 30%;" onclick="plusScreen('-')">-</button>
+                <br>
+                <button class="numberContainer" id="t" style="width: 45%; height: 30%;" onclick="plusScreen('/')">/</button>
+                <br>
+                <button class="numberContainer" id="t" style="width: 45%; height: 30%;" onclick="plusScreen('*')">*</button>
+                <br>
+            </div>
+
+            <button class="numberContainer" style="width:81.5%; height: 7.5%; margin-left:1.5%;" id="t" onclick="calculate()">=</button>
+        </div>
+</body>
+</html>
